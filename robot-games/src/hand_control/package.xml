@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>hand_control</name>
+  <version>0.1.0</version>
+  <description>天轶2 因时灵巧手控制包(机器人运动会·灵巧手专项赛)</description>
+  <maintainer email="dev@local">robot-games</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <!-- bodyctrl_msgs 为机器人本体消息包,部署到 x86 主控后可用;
+       topic 控制不依赖它,只有 service 接口(速度/力矩/清错)需要 -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

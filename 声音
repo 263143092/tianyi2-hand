@@ -1,0 +1,4 @@
+# 恢复原始配置（重新启用 G 键/F 键音频触发）
+cd /opt/PARTITIONS/A/ros2ws/install
+sudo tar xzf /home/ubuntu/hand_pkgs/audio_config_original.tar.gz
+# 重启机器人生效

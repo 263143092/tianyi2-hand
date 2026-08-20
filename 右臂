@@ -1,0 +1,11 @@
+
+# 1. SSH 登录
+ssh ubuntu@192.168.3.192
+# 密码: 123
+
+
+
+
+source /home/ubuntu/data/param/ros2_setup.bash && source /home/ubuntu/ros2ws/install/setup.bash && export PYTHONPATH=/home/ubuntu/hand_pkgs:$PYTHONPATH && python3 /home/ubuntu/hand_pkgs/you.py
+
+

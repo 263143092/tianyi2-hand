@@ -1,0 +1,32 @@
+# ── 敏感文件（凭据/个人信息，绝不提交）──
+ssh_askpass.sh
+ssh_askpass_nvidia.sh
+*askpass*
+
+# ── 厂商/比赛版权文档 ──
+*.pdf
+*.docx
+*.xlsx
+*.tar.gz
+*.zip
+
+# ── 第三方库（见 README 安装说明）──
+pyrh56/
+
+# ── AI 工具配置 ──
+.claude/
+.cursorrules
+
+# ── 系统/缓存 ──
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.onnx
+
+# ── 厂商 SDK 文档提取文本 ──
+robot-games/docs/sdk-doc-extract.txt
+
+# 日志（含本机用户名等信息）
+*.log

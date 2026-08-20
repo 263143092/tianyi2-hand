@@ -1,0 +1,13 @@
+[Unit]
+Description=Arm Teleop H-Down
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+ExecStart=/bin/bash -c "source /home/ubuntu/data/param/ros2_setup.bash && source /home/ubuntu/ros2ws/install/setup.bash && export PYTHONPATH=/home/ubuntu/hand_pkgs:\$PYTHONPATH && python3 /home/ubuntu/hand_pkgs/teleop_arm.py"
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
